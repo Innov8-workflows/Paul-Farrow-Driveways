@@ -36,8 +36,8 @@ a{color:inherit;text-decoration:none}
 .btn-green:hover{background:var(--green-d);transform:translateY(-2px)}
 .btn-navy{background:var(--navy);color:#fff}
 .btn-navy:hover{background:var(--navy2);transform:translateY(-2px)}
-.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
-.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-ghost{background:rgba(7,23,58,.5);color:#fff;border:2px solid #fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
 
 /* NAV */
 header{position:fixed;top:0;left:0;right:0;z-index:90;transition:.3s}
@@ -263,6 +263,7 @@ footer ul li a:hover{color:#7ee2a4}
   .mbar{display:grid}
   body{padding-bottom:62px}
   .scroll-hint{display:none}
+  .slide::before{background:linear-gradient(180deg,rgba(7,23,58,.74) 0%,rgba(7,23,58,.84) 100%)}
   .form .row{grid-template-columns:1fr}
 }
 </style>
